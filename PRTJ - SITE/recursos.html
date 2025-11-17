@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apoio Mental Escolar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(180deg, #1b1a1f 0%, #0e0d11 100%);
+      color: #e7e6ef;
+      font-family: 'Quicksand', sans-serif;
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(90deg, #3b2f4a, #2c2435);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Transições suaves */
+    a, button {
+      transition: all 0.3s ease;
+    }
+
+    /* Hover elegante */
+    a:hover {
+      color: #c9b6ff;
+    }
+
+    /* Cartões */
+    .card {
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: all 0.3s ease;
+    }
+    .card:hover {
+      background-color: rgba(255, 255, 255, 0.12);
+      transform: translateY(-4px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    /* Fade-in suave */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 0.8s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header com faixa e logo clicável -->
+  <header class="w-full py-4 shadow-lg relative z-10 fade-in">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-8">
+      <a href="index.html" class="flex items-center space-x-4 group">
+        <img src="logo.png" alt="Logo Apoio Mental Escolar" class="w-14 h-14 rounded-full shadow-md transform group-hover:scale-110 transition">
+        <div>
+          <h1 class="text-3xl font-bold text-gray-100 group-hover:text-indigo-300 transition">Entre Nós</h1>
+          <p class="text-sm text-gray-300">Cuidar de quem ensina e aprende é cuidar do futuro 🌼</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex space-x-6 text-gray-300">
+        <a href="recursos.html" class="text-indigo-300 border-b-2 border-indigo-400 pb-1">Recursos</a>
+        <a href="#" class="hover:text-indigo-300">Fale Conosco</a>
+        <a href="sobre.html" class="hover:text-indigo-300">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Introdução -->
+  <section class="text-center py-16 px-6 max-w-4xl mx-auto fade-in">
+    <h2 class="text-3xl font-bold text-indigo-300 mb-4">Recursos de Apoio</h2>
+    <p class="text-gray-400 text-lg leading-relaxed">
+      Aqui você encontra materiais, ferramentas e contatos que podem ajudar na promoção 
+      da <span class="text-indigo-300 font-medium">saúde mental e do bem-estar</span> no ambiente escolar.
+    </p>
+  </section>
+
+  <!-- Materiais Educativos -->
+  <section class="max-w-6xl mx-auto px-6 py-12 fade-in">
+    <h3 class="text-2xl font-semibold text-indigo-300 mb-6 text-center">🧠 Materiais Educativos</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="card p-6 rounded-lg shadow-md">
+        <h4 class="text-lg font-semibold mb-2 text-gray-100">Ansiedade na Escola</h4>
+        <p class="text-gray-400 mb-3">Entenda como identificar e lidar com a ansiedade no ambiente escolar.</p>
+        <a href="#" class="text-indigo-400 hover:underline">Ler mais</a>
+      </div>
+
+      <div class="card p-6 rounded-lg shadow-md">
+        <h4 class="text-lg font-semibold mb-2 text-gray-100">Autocuidado para Educadores</h4>
+        <p class="text-gray-400 mb-3">Práticas simples para professores preservarem sua saúde mental.</p>
+        <a href="#" class="text-indigo-400 hover:underline">Baixar cartilha</a>
+      </div>
+
+      <div class="card p-6 rounded-lg shadow-md">
+        <h4 class="text-lg font-semibold mb-2 text-gray-100">Comunicação Empática</h4>
+        <p class="text-gray-400 mb-3">Como a empatia pode transformar o ambiente escolar.</p>
+        <a href="#" class="text-indigo-400 hover:underline">Ver vídeo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ferramentas e Exercícios -->
+  <section class="max-w-6xl mx-auto px-6 py-12 border-t border-gray-700 fade-in">
+    <h3 class="text-2xl font-semibold text-indigo-300 mb-6 text-center">💬 Ferramentas e Exercícios</h3>
+    <ul class="space-y-4 text-gray-400 text-lg">
+      <li>🌿 <span class="text-gray-300">Técnicas de respiração consciente</span> — práticas simples para relaxar antes das aulas.</li>
+      <li>🪞 <span class="text-gray-300">Diário emocional</span> — registre sentimentos e reflita sobre o dia (modelo disponível para download).</li>
+      <li>🎧 <span class="text-gray-300">Meditação guiada curta</span> — áudio para focar e aliviar tensões em poucos minutos.</li>
+    </ul>
+  </section>
+
+  <!-- Onde Buscar Ajuda -->
+  <section class="max-w-6xl mx-auto px-6 py-12 border-t border-gray-700 fade-in">
+    <h3 class="text-2xl font-semibold text-indigo-300 mb-6 text-center">📞 Onde Buscar Ajuda</h3>
+    <div class="text-gray-400 space-y-4">
+      <p><strong class="text-gray-200">CVV (Centro de Valorização da Vida):</strong> 188 — atendimento gratuito e confidencial 24h.</p>
+      <p><strong class="text-gray-200">CAPS:</strong> Centros de Atenção Psicossocial — atendimento presencial pelo SUS.</p>
+      <p><a href="https://www.gov.br/saude/pt-br/assuntos/saude-mental/caps" target="_blank" class="text-indigo-400 hover:underline">Localize o CAPS mais próximo</a></p>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="bg-gray-800 border-t border-gray-700 text-center text-gray-400 py-6 mt-12 fade-in">
+    © 2025 Apoio Mental Escolar — Promovendo bem-estar e empatia nas escolas
+  </footer>
+
+</body>
+</html>

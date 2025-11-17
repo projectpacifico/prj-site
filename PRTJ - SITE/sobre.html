@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre — Apoio Mental Escolar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(180deg, #1b1a1f 0%, #0e0d11 100%);
+      color: #e7e6ef;
+      font-family: 'Quicksand', sans-serif;
+      overflow-x: hidden;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(90deg, #3b2f4a, #2c2435);
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .btn-voltar {
+      background-color: #6b5b95;
+      transition: all 0.3s ease;
+    }
+    .btn-voltar:hover {
+      background-color: #8673ac;
+      transform: scale(1.05);
+    }
+
+    /* Cartões estilo Headspace (cores suaves e alegres) */
+    .card {
+      border-radius: 1rem;
+      transition: all 0.3s ease;
+      padding: 1.5rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      color: #1b1a1f;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 22px rgba(0,0,0,0.4);
+    }
+
+    .card-romulo {
+      background: linear-gradient(135deg, #FECF6A, #FDBB74); /* Laranja ensolarado */
+    }
+
+    .card-nicolas {
+      background: linear-gradient(135deg, #A3E1FF, #8FD3FE); /* Azul céu suave */
+    }
+
+    .card-joao {
+      background: linear-gradient(135deg, #A8E6CF, #B2EBB8); /* Verde menta suave */
+    }
+
+    .card-christophe {
+      background: linear-gradient(135deg, #E1BEE7, #D6B4FC); /* Lilás meditativo */
+    }
+
+    .card h4 {
+      color: #1b1a1f;
+      font-weight: 700;
+    }
+
+    .card p {
+      color: #2e2e2e;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="w-full py-5 shadow-lg relative z-10">
+    <div class="max-w-7xl mx-auto flex items-center px-8 space-x-4">
+      <img src="logo.png" alt="Logo Apoio Mental Escolar" class="w-14 h-14 rounded-full shadow-md">
+      <div>
+        <h1 class="text-3xl font-bold text-gray-100">Entre Nós</h1>
+        <p class="text-sm text-gray-300">Cuidar de quem ensina e aprende é cuidar do futuro 🌼</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav class="bg-white/10 backdrop-blur-md text-gray-200 flex justify-center space-x-8 py-3 rounded-full shadow-sm max-w-md mx-auto mt-6">
+    <a href="index.html" class="hover:text-white font-medium transition">Início</a>
+    <a href="recursos.html" class="hover:text-white font-medium transition">Recursos</a>
+    <a href="#" class="text-white font-semibold">Sobre</a>
+  </nav>
+
+  <!-- Seção: Sobre o Projeto -->
+  <section class="max-w-4xl mx-auto px-6 py-16 text-center fade-in">
+    <h2 class="text-3xl font-semibold text-gray-100 mb-6">Sobre o Projeto 🌿</h2>
+    <p class="text-lg leading-relaxed text-gray-300 mb-6">
+      O <span class="font-semibold text-lilac-200">Apoio Mental Escolar</span> nasceu do desejo de criar um espaço onde o bem-estar emocional 
+      e a tranquilidade sejam parte do ambiente de aprendizado.
+    </p>
+    <p class="text-lg leading-relaxed text-gray-300 mb-6">
+      Nosso propósito é apoiar estudantes e professores, oferecendo recursos e reflexões que fortaleçam 
+      a empatia, a escuta e o autocuidado.  
+      Acreditamos que cuidar da mente é também cuidar do futuro 🌼
+    </p>
+  </section>
+
+  <!-- Seção: Equipe -->
+  <section class="max-w-5xl mx-auto px-6 pb-20 text-center fade-in">
+    <h3 class="text-2xl font-semibold text-gray-100 mb-6">Quem Somos 👥</h3>
+    <p class="text-gray-300 mb-10">
+      Este projeto foi desenvolvido por quatro alunos dedicados, unidos pela vontade de tornar 
+      o ambiente escolar mais saudável e acolhedor.
+    </p>
+
+    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-8">
+      <div class="card card-romulo">
+        <h4 class="text-xl font-semibold mb-1">Rômulo Vitor</h4>
+        <p class="text-sm">Idealizador e fodedor de crianças</p>
+      </div>
+      <div class="card card-nicolas">
+        <h4 class="text-xl font-semibold mb-1">Nicolas Emanuel</h4>
+        <p class="text-sm">Hentai analiser</p>
+      </div>
+      <div class="card card-joao">
+        <h4 class="text-xl font-semibold mb-1">João Guilherme</h4>
+        <p class="text-sm">Desensvovedor Senior, Responsavel pela indentidade visual, front-end</p>
+      </div>
+      <div class="card card-christophe">
+        <h4 class="text-xl font-semibold mb-1">Christophe Renan</h4>
+        <p class="text-sm">Desenvoldedor, Responsavel pelo front e back-end</p>
+      </div>
+    </div>
+
+    <a href="index.html" class="inline-block mt-10 px-8 py-3 rounded-full shadow-lg btn-voltar text-white">
+      ← Voltar para o início
+    </a>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="text-center text-gray-400 py-8 border-t border-white/10">
+    <p>© 2025 Apoio Mental Escolar — Promovendo bem-estar e empatia nas escolas</p>
+  </footer>
+
+</body>
+</html>
